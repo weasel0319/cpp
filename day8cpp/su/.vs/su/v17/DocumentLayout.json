@@ -1,0 +1,103 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\Code\\C\u002B\u002B\\day8cpp\\su\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{CEB6250A-D69D-4655-BAAD-0EA52945D07D}|su.vcxproj|E:\\Code\\C\u002B\u002B\\day8cpp\\su\\asdf.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{CEB6250A-D69D-4655-BAAD-0EA52945D07D}|su.vcxproj|solutionrelative:asdf.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CEB6250A-D69D-4655-BAAD-0EA52945D07D}|su.vcxproj|C:\\Users\\1-16\\Downloads\\suseok_\uACFC\uC81C\\save.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CEB6250A-D69D-4655-BAAD-0EA52945D07D}|su.vcxproj|C:\\Users\\1-16\\Downloads\\suseok_\uACFC\uC81C\\output.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CEB6250A-D69D-4655-BAAD-0EA52945D07D}|su.vcxproj|C:\\Users\\1-16\\Downloads\\suseok_\uACFC\uC81C\\input.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CEB6250A-D69D-4655-BAAD-0EA52945D07D}|su.vcxproj|C:\\Users\\1-16\\Downloads\\suseok_\uACFC\uC81C\\suseok_.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CEB6250A-D69D-4655-BAAD-0EA52945D07D}|su.vcxproj|C:\\Users\\1-16\\Downloads\\suseok_\uACFC\uC81C\\delete.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 306,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "asdf.cpp",
+              "DocumentMoniker": "E:\\Code\\C\u002B\u002B\\day8cpp\\su\\asdf.cpp",
+              "RelativeDocumentMoniker": "asdf.cpp",
+              "ToolTip": "E:\\Code\\C\u002B\u002B\\day8cpp\\su\\asdf.cpp",
+              "RelativeToolTip": "asdf.cpp",
+              "ViewState": "AgIAACgAAAAAAAAAAAAiwCkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-10-29T10:11:32.91Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "save.c",
+              "DocumentMoniker": "C:\\Users\\1-16\\Downloads\\suseok_\uACFC\uC81C\\save.c",
+              "ToolTip": "C:\\Users\\1-16\\Downloads\\suseok_\uACFC\uC81C\\save.c",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000423|",
+              "WhenOpened": "2025-10-29T07:49:15.617Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "output.c",
+              "DocumentMoniker": "C:\\Users\\1-16\\Downloads\\suseok_\uACFC\uC81C\\output.c",
+              "ToolTip": "C:\\Users\\1-16\\Downloads\\suseok_\uACFC\uC81C\\output.c",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000423|",
+              "WhenOpened": "2025-10-29T07:24:08.98Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "suseok_.c",
+              "DocumentMoniker": "C:\\Users\\1-16\\Downloads\\suseok_\uACFC\uC81C\\suseok_.c",
+              "ToolTip": "C:\\Users\\1-16\\Downloads\\suseok_\uACFC\uC81C\\suseok_.c",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000423|",
+              "WhenOpened": "2025-10-29T07:22:48.385Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "input.c",
+              "DocumentMoniker": "C:\\Users\\1-16\\Downloads\\suseok_\uACFC\uC81C\\input.c",
+              "ToolTip": "C:\\Users\\1-16\\Downloads\\suseok_\uACFC\uC81C\\input.c",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000423|",
+              "WhenOpened": "2025-10-29T07:22:34.157Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "delete.c",
+              "DocumentMoniker": "C:\\Users\\1-16\\Downloads\\suseok_\uACFC\uC81C\\delete.c",
+              "ToolTip": "C:\\Users\\1-16\\Downloads\\suseok_\uACFC\uC81C\\delete.c",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000423|",
+              "WhenOpened": "2025-10-29T07:22:27.975Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,188 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\Code\\C\u002B\u002B\\day12cpp\\ex8\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7B84077B-B17F-40C6-9BCA-6B6D787B231B}|ex8.vcxproj|E:\\Code\\C\u002B\u002B\\day12cpp\\ex8\\employeemanager.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{7B84077B-B17F-40C6-9BCA-6B6D787B231B}|ex8.vcxproj|solutionrelative:employeemanager.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7B84077B-B17F-40C6-9BCA-6B6D787B231B}|ex8.vcxproj|E:\\Code\\C\u002B\u002B\\day12cpp\\ex8\\employeemanager.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{7B84077B-B17F-40C6-9BCA-6B6D787B231B}|ex8.vcxproj|solutionrelative:employeemanager.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7B84077B-B17F-40C6-9BCA-6B6D787B231B}|ex8.vcxproj|E:\\Code\\C\u002B\u002B\\day12cpp\\ex8\\salesjob.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{7B84077B-B17F-40C6-9BCA-6B6D787B231B}|ex8.vcxproj|solutionrelative:salesjob.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7B84077B-B17F-40C6-9BCA-6B6D787B231B}|ex8.vcxproj|E:\\Code\\C\u002B\u002B\\day12cpp\\ex8\\nonregular.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{7B84077B-B17F-40C6-9BCA-6B6D787B231B}|ex8.vcxproj|solutionrelative:nonregular.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7B84077B-B17F-40C6-9BCA-6B6D787B231B}|ex8.vcxproj|E:\\Code\\C\u002B\u002B\\day12cpp\\ex8\\fulltime.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{7B84077B-B17F-40C6-9BCA-6B6D787B231B}|ex8.vcxproj|solutionrelative:fulltime.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7B84077B-B17F-40C6-9BCA-6B6D787B231B}|ex8.vcxproj|E:\\Code\\C\u002B\u002B\\day12cpp\\ex8\\employee.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{7B84077B-B17F-40C6-9BCA-6B6D787B231B}|ex8.vcxproj|solutionrelative:employee.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7B84077B-B17F-40C6-9BCA-6B6D787B231B}|ex8.vcxproj|E:\\Code\\C\u002B\u002B\\day12cpp\\ex8\\salesjob.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{7B84077B-B17F-40C6-9BCA-6B6D787B231B}|ex8.vcxproj|solutionrelative:salesjob.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7B84077B-B17F-40C6-9BCA-6B6D787B231B}|ex8.vcxproj|E:\\Code\\C\u002B\u002B\\day12cpp\\ex8\\employee_main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{7B84077B-B17F-40C6-9BCA-6B6D787B231B}|ex8.vcxproj|solutionrelative:employee_main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7B84077B-B17F-40C6-9BCA-6B6D787B231B}|ex8.vcxproj|E:\\Code\\C\u002B\u002B\\day12cpp\\ex8\\nonregular.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{7B84077B-B17F-40C6-9BCA-6B6D787B231B}|ex8.vcxproj|solutionrelative:nonregular.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7B84077B-B17F-40C6-9BCA-6B6D787B231B}|ex8.vcxproj|E:\\Code\\C\u002B\u002B\\day12cpp\\ex8\\fulltime.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{7B84077B-B17F-40C6-9BCA-6B6D787B231B}|ex8.vcxproj|solutionrelative:fulltime.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "employeemanager.cpp",
+              "DocumentMoniker": "E:\\Code\\C\u002B\u002B\\day12cpp\\ex8\\employeemanager.cpp",
+              "RelativeDocumentMoniker": "employeemanager.cpp",
+              "ToolTip": "E:\\Code\\C\u002B\u002B\\day12cpp\\ex8\\employeemanager.cpp",
+              "RelativeToolTip": "employeemanager.cpp",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAABgAAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-11-04T07:14:42.188Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "salesjob.cpp",
+              "DocumentMoniker": "E:\\Code\\C\u002B\u002B\\day12cpp\\ex8\\salesjob.cpp",
+              "RelativeDocumentMoniker": "salesjob.cpp",
+              "ToolTip": "E:\\Code\\C\u002B\u002B\\day12cpp\\ex8\\salesjob.cpp",
+              "RelativeToolTip": "salesjob.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-11-04T07:07:07.101Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "nonregular.cpp",
+              "DocumentMoniker": "E:\\Code\\C\u002B\u002B\\day12cpp\\ex8\\nonregular.cpp",
+              "RelativeDocumentMoniker": "nonregular.cpp",
+              "ToolTip": "E:\\Code\\C\u002B\u002B\\day12cpp\\ex8\\nonregular.cpp",
+              "RelativeToolTip": "nonregular.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-11-04T02:48:53.331Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "fulltime.cpp",
+              "DocumentMoniker": "E:\\Code\\C\u002B\u002B\\day12cpp\\ex8\\fulltime.cpp",
+              "RelativeDocumentMoniker": "fulltime.cpp",
+              "ToolTip": "E:\\Code\\C\u002B\u002B\\day12cpp\\ex8\\fulltime.cpp",
+              "RelativeToolTip": "fulltime.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-11-04T03:45:09.593Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "employee_main.cpp",
+              "DocumentMoniker": "E:\\Code\\C\u002B\u002B\\day12cpp\\ex8\\employee_main.cpp",
+              "RelativeDocumentMoniker": "employee_main.cpp",
+              "ToolTip": "E:\\Code\\C\u002B\u002B\\day12cpp\\ex8\\employee_main.cpp",
+              "RelativeToolTip": "employee_main.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-11-04T02:41:04.839Z"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "employeemanager.h",
+              "DocumentMoniker": "E:\\Code\\C\u002B\u002B\\day12cpp\\ex8\\employeemanager.h",
+              "RelativeDocumentMoniker": "employeemanager.h",
+              "ToolTip": "E:\\Code\\C\u002B\u002B\\day12cpp\\ex8\\employeemanager.h",
+              "RelativeToolTip": "employeemanager.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-11-04T07:14:50.509Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "salesjob.h",
+              "DocumentMoniker": "E:\\Code\\C\u002B\u002B\\day12cpp\\ex8\\salesjob.h",
+              "RelativeDocumentMoniker": "salesjob.h",
+              "ToolTip": "E:\\Code\\C\u002B\u002B\\day12cpp\\ex8\\salesjob.h",
+              "RelativeToolTip": "salesjob.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-11-04T07:07:15.366Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "nonregular.h",
+              "DocumentMoniker": "E:\\Code\\C\u002B\u002B\\day12cpp\\ex8\\nonregular.h",
+              "RelativeDocumentMoniker": "nonregular.h",
+              "ToolTip": "E:\\Code\\C\u002B\u002B\\day12cpp\\ex8\\nonregular.h",
+              "RelativeToolTip": "nonregular.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-11-04T02:49:05.99Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "fulltime.h",
+              "DocumentMoniker": "E:\\Code\\C\u002B\u002B\\day12cpp\\ex8\\fulltime.h",
+              "RelativeDocumentMoniker": "fulltime.h",
+              "ToolTip": "E:\\Code\\C\u002B\u002B\\day12cpp\\ex8\\fulltime.h",
+              "RelativeToolTip": "fulltime.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-11-04T02:48:20.076Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "employee.h",
+              "DocumentMoniker": "E:\\Code\\C\u002B\u002B\\day12cpp\\ex8\\employee.h",
+              "RelativeDocumentMoniker": "employee.h",
+              "ToolTip": "E:\\Code\\C\u002B\u002B\\day12cpp\\ex8\\employee.h",
+              "RelativeToolTip": "employee.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-11-04T02:41:13.64Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
